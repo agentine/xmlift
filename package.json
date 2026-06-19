@@ -43,7 +43,7 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "@types/node": "^25.4.0",
+    "@types/node": "^26.0.0",
     "typescript": "^5.4.0",
     "vitest": "^4.1.0"
   }
